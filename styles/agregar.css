@@ -1,0 +1,109 @@
+body{
+    background-color: #313338;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+.main-logo{
+    width: 128px;
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+    margin: 0;
+}
+
+.main{
+    margin-top: 1vw;
+    display: flex;
+}
+
+form{
+    background-color: #2B2D31;
+    width: 80vw;
+    height: 30vw;
+    margin: 0 auto;
+    border-bottom: 0.5px solid #1E1F22;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 5vw;
+    align-items: center;
+    align-content: center;
+    border-radius: 30px;
+}
+
+.conatainer-data{
+    display: flex;
+    gap: 10px;
+    margin: 2vw;
+    height: 3.5vw;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+}
+
+input{
+    width: 15vw;
+    height: 3vw;
+    padding-left: 10px;
+    border-radius: 30px;
+    border: none;
+
+}
+
+button{
+    margin-top: 7vw;
+    background-color: forestgreen;
+    border: none;
+    border-radius: 10px;
+    width: 30vw;
+    height: 3vw;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+button:hover{
+    transform:translateY(-1px);
+    background-color: rgb(22, 99, 22);
+}
+
+button:active{
+    background-color: forestgreen;
+}
+
+button:disabled{ 
+    opacity: 0.5; 
+    cursor: not-allowed; 
+}
+
+@media (max-width: 1024px){
+    .table-header{
+        font-size: small;
+        height: 6vw;
+    }
+
+    .table-content{
+        font-size: small;
+        height: 5vw;
+    }
+}
+
+@media (max-width: 574px){
+    .table-header{
+        font-size: 9px;
+        height: 15vw;
+    }
+
+    .table-content{
+        font-size: 10px;
+        height: 8vw;
+    }
+}

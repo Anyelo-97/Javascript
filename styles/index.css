@@ -14,13 +14,14 @@ h1{
     border-radius: 30px;
     width: 40vw;
     height: 40vw;
-    margin: 5vw 30vw;
+    margin: 5vw auto;
     text-align: center;
     padding: 0;
+  
 }
 
-p{
-    margin: 0 6vw;
+label{
+    margin: 0;
     text-align: start;
 }
 
@@ -52,4 +53,35 @@ button:hover{
 
 button:active{
     background-color: forestgreen;
+}
+
+button:disabled{ 
+    opacity: 0.5; 
+    cursor: not-allowed; 
+}
+
+@media (max-width: 1024px){
+    .main-container{
+        height: 50vw;
+        width: 70vw;
+        margin: 10vw auto;
+    }
+}
+
+@media (max-width: 374px){
+    .main-container{
+        height: 80vw;
+    }
+
+    input{
+        height: 5vw;
+        width: 50vw;
+        margin: 0;
+    }
+
+    button{
+        height: 5vw;
+        width: 50vw;
+    }
+
 }
