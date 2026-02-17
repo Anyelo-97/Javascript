@@ -35,7 +35,7 @@ input{
 }
 
 button{
-    margin-top: 7vw;
+    margin: 4vw 0;
     background-color: forestgreen;
     border: none;
     border-radius: 10px;
@@ -45,6 +45,22 @@ button{
     cursor: pointer;
     transition: 0.5s ease;
 }
+
+.select{
+    border: none;
+    border-radius: 10px;
+    width: 15vw;
+    height: 1.2vw;
+    text-align: center;
+}
+
+option{
+    background-color: #313338;
+    color: white;
+    border: none;
+}
+
+
 
 button:hover{
     transform:translateY(-1px);
